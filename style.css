@@ -1,0 +1,22 @@
+body {background: #d0e4f5 url("/images/smiley.png") left top no-repeat;
+  min-height: 280px;
+}
+h1 {
+    letter-spacing: 1.5rem;
+    color: rgb(57, 87, 87);
+    font-size: 4rem;
+    text-align: center;
+    text-transform:lowercase;
+}
+.main-text{
+    color: rgb(118, 136, 136);
+}
+h2 {
+
+    color: rgb(109, 142, 142);
+}
+p {
+ line-height: 1.5;
+ font-size: 1rem;
+
+}
